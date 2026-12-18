@@ -1,6 +1,6 @@
 {
   "vigencias": [
     {"desde": "2026-01-01", "anio": 2026, "smmlv": 1750905, "auxilio": 249095, "divisor": 210, "semanaHoras": 42, "nocturnoDesde": 19, "dominical": 0.9, "nocturno": 0.35, "extraDiurna": 0.25, "extraNocturna": 0.75, "salud": 0.04, "pension": 0.04},
-    {"desde": "2027-07-01", "anio": 2026, "smmlv": 1750905, "auxilio": 249095, "divisor": 210, "semanaHoras": 42, "nocturnoDesde": 19, "dominical": 1.0, "nocturno": 0.35, "extraDiurna": 0.25, "extraNocturna": 0.75, "salud": 0.04, "pension": 0.04}
+    {"desde": "2027-07-01", "anio": 2027, "smmlv": 1927746, "auxilio": 294254, "divisor": 210, "semanaHoras": 42, "nocturnoDesde": 19, "dominical": 1.0, "nocturno": 0.35, "extraDiurna": 0.25, "extraNocturna": 0.75, "salud": 0.04, "pension": 0.04}
   ]
 }
