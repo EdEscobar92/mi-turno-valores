@@ -1,0 +1,27 @@
+name: Convertir listado de empresas
+on:
+  push:
+    paths: ['listados/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  convertir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pdfplumber
+      - name: Convertir los PDF
+        env:
+          SALIDA: empresas.csv
+        run: python convertir_listado.py "$(cat listados/corte.txt | tr -d '[:space:]')" listados/*.pdf
+      - name: Guardar el resultado
+        run: |
+          git config user.name "actualizador"
+          git config user.email "actions@users.noreply.github.com"
+          git add empresas.csv
+          git diff --cached --quiet || git commit -m "Actualizar listado de empresas"
+          git push
