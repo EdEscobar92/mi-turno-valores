@@ -1,4 +1,46 @@
 {
   "actualizado": "2026-12-20",
-  "puestos": []
+  "puestos": [
+    {
+      "empresa": "Seguridad del sur",
+      "puesto": "CC Unicentro pasto",
+      "codigos": [
+        {
+          "codigo": "0",
+          "color": "blanco",
+          "significado": ""
+        },
+        {
+          "codigo": "1",
+          "color": "amarillo",
+          "significado": ""
+        },
+        {
+          "codigo": "2",
+          "color": "rojo",
+          "significado": ""
+        },
+        {
+          "codigo": "3",
+          "color": "naranja",
+          "significado": ""
+        },
+        {
+          "codigo": "4",
+          "color": "gris",
+          "significado": ""
+        },
+        {
+          "codigo": "5",
+          "color": "negro",
+          "significado": ""
+        },
+        {
+          "codigo": "6",
+          "color": "verde",
+          "significado": ""
+        }
+      ]
+    }
+  ]
 }
