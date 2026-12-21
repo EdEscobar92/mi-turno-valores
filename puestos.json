@@ -1,0 +1,20 @@
+{
+  "actualizado": "2026-12-20",
+  "puestos": [
+    {
+      "empresa": "Seguridad del Sur",
+      "puesto": "CC Unicentro",
+      "codigos": [
+        {"codigo": "0", "color": "blanco", "significado": "Ejemplo: escriba aquí qué significa"},
+        {"codigo": "1", "color": "amarillo", "significado": "Ejemplo: escriba aquí qué significa"},
+        {"codigo": "2", "color": "rojo", "significado": "Ejemplo: escriba aquí qué significa"},
+        {"codigo": "3", "color": "verde", "significado": "Ejemplo: escriba aquí qué significa"},
+        {"codigo": "4", "color": "azul", "significado": "Ejemplo: escriba aquí qué significa"},
+        {"codigo": "5", "color": "naranja", "significado": "Ejemplo: escriba aquí qué significa"},
+        {"codigo": "6", "color": "negro", "significado": "Ejemplo: escriba aquí qué significa"},
+        {"codigo": "7", "color": "morado", "significado": "Ejemplo: escriba aquí qué significa"},
+        {"codigo": "8", "color": "gris", "significado": "Ejemplo: escriba aquí qué significa"}
+      ]
+    }
+  ]
+}
