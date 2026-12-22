@@ -3,6 +3,17 @@
   "puestos": [
     {
       "empresa": "Seguridad del sur",
+      "puesto": "Alcaldía",
+      "codigos": [
+        {
+          "codigo": "1.22",
+          "color": "blanco",
+          "significado": "estoy aquí"
+        }
+      ]
+    },
+    {
+      "empresa": "Seguridad del sur",
       "puesto": "CC Unicentro pasto",
       "codigos": [
         {
