@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "puestos": [
     {
       "empresa": "Seguridad del sur",
@@ -22,7 +22,7 @@
         },
         {
           "codigo": "3",
-          "color": "naranja",
+          "color": "rosado",
           "significado": ""
         },
         {
@@ -38,6 +38,31 @@
         {
           "codigo": "6",
           "color": "verde",
+          "significado": ""
+        },
+        {
+          "codigo": "7",
+          "color": "cafe",
+          "significado": ""
+        },
+        {
+          "codigo": "8",
+          "color": "naranja",
+          "significado": ""
+        },
+        {
+          "codigo": "9",
+          "color": "morado",
+          "significado": ""
+        },
+        {
+          "codigo": "10",
+          "color": "beige",
+          "significado": ""
+        },
+        {
+          "codigo": "11",
+          "color": "azul",
           "significado": ""
         }
       ]
