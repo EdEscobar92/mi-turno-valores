@@ -1,6 +1,17 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "puestos": [
+    {
+      "empresa": "Seguridad del sur",
+      "puesto": "Alcaldía",
+      "codigos": [
+        {
+          "codigo": "12.1",
+          "color": "",
+          "significado": "encontrado"
+        }
+      ]
+    },
     {
       "empresa": "Seguridad del Sur",
       "puesto": "CC Unicentro",
